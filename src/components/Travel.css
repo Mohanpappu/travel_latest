@@ -1,0 +1,145 @@
+/* ✅ Top Banner */
+.header-banner {
+  width: 100%;
+  height: 320px; /* Adjust as needed */
+  position: relative;
+  overflow: hidden;
+  border-bottom: 4px solid #ff9900;
+}
+
+.travel-header-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures full image coverage */
+  object-position: center; /* Keeps center focus */
+  display: block;
+  filter: brightness(0.9); /* Slight dim for contrast */
+  transition: transform 1.2s ease;
+}
+
+.header-banner:hover .travel-header-image {
+  transform: scale(1.05); /* Smooth zoom on hover */
+}
+
+/* ✅ Optional Overlay with Title */
+.header-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.25); /* Subtle dark overlay */
+}
+
+.header-title {
+  color: #fff;
+  font-size: 32px;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+/* ✅ Responsive Image */
+@media (max-width: 768px) {
+  .header-banner {
+    height: 200px;
+  }
+
+  .header-title {
+    font-size: 22px;
+  }
+}
+
+/* ✅ Navbar */
+.travel-navbar {
+  background-color: #0c0f13;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  position: sticky;       /* makes navbar stick */
+  top: 0;                 /* sticks to top */
+  z-index: 1000;          /* ensures it stays above content */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.travel-navbar.scrolled {
+  background-color: #0c0f13e8; /* slightly transparent dark */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+/* ✅ Brand Title */
+.brand-title {
+  color: #ff9900 !important;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* ✅ Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff9900;
+}
+
+.nav-link.active {
+  color: #ff9900;
+  font-weight: bold;
+}
+
+/* ✅ Booking Card */
+.booking-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 15px 20px;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+  width: fit-content;
+}
+
+.tab-item {
+  text-align: center;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  background: #f9f9f9;
+  border: none;
+  cursor: pointer;
+}
+
+.tab-item:hover {
+  background: #f3f3f3;
+}
+
+.tab-item.active {
+  background: #ff9900;
+  color: #fff;
+}
+
+/* ✅ Other Sections */
+.section {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
